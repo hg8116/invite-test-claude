@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Cormorant Garamond", serif;
+  --font-sans: "Jost", sans-serif;
+  --font-script: "Pinyon Script", cursive;
+  --color-paper: #f3eef6;
+  --color-ink: #3b3350;
+  --color-sea: #2f5fa8;
+  --color-night: #141a1c;
+  --color-blush: #d9a5b3;
+}
+
+html, body, #root { min-height: 100%; }
+body {
+  margin: 0;
+  background: #cfc6d8;
+  color: var(--color-ink);
+  font-family: var(--font-serif);
+  -webkit-font-smoothing: antialiased;
+}
+.paper {
+  background-color: #f1ecf4;
+  background-image:
+    url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='300' height='300'><filter id='f'><feTurbulence type='fractalNoise' baseFrequency='.04 .9' numOctaves='4' seed='4'/><feColorMatrix values='0 0 0 0 .45  0 0 0 0 .4  0 0 0 0 .5  0 0 0 .28 0'/></filter><rect width='300' height='300' filter='url(%23f)'/></svg>"),
+    url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='200' height='200'><filter id='f'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' seed='8'/><feColorMatrix values='0 0 0 0 .5  0 0 0 0 .45  0 0 0 0 .55  0 0 0 .22 0'/></filter><rect width='200' height='200' filter='url(%23f)'/></svg>");
+}
+.caps { font-family: var(--font-sans); text-transform: uppercase; letter-spacing: .28em; font-size: .68rem; }
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
